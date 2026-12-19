@@ -1,0 +1,21 @@
+node_modules/
+.expo/
+.dist/
+*.log
+.npm
+.yarn
+.DS_Store
+Thumbs.db
+
+# Encryption keys - NEVER commit
+.encryption-keys.json
+.env
+.env.local
+.env.*.local
+
+# Optional IDE settings
+.vscode/
+.idea/
+
+# Optional test coverage
+coverage/
